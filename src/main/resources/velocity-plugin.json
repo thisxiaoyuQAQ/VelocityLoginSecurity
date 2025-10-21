@@ -1,0 +1,9 @@
+{
+  "id": "velocityloginsecurity",
+  "name": "VelocityLoginSecurity",
+  "version": "1.0.0",
+  "description": "Enhanced player login security for Velocity proxy servers",
+  "authors": ["Yu"],
+  "dependencies": [],
+  "main": "com.xiaoyu.LoginHelper"
+}
